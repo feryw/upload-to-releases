@@ -1,5 +1,5 @@
 name: "upload-to-releases"
-author: "ophub"
+author: "wyref"
 description: "Upload files to GitHub Releases using the GitHub REST API"
 inputs:
   repo:
